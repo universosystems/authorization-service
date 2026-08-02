@@ -6,7 +6,7 @@ spring:
   datasource:
     url: ${DB_URL:jdbc:postgresql://localhost:5432/authorization-service}
     username: ${DB_USERNAME:postgres}
-    password: ${DB_PASSWORD:Christian12345%}
+    password: ${DB_PASSWORD}
     driver-class-name: org.postgresql.Driver
   jpa:
     hibernate:
@@ -23,7 +23,7 @@ app:
   cors:
     allowed-origin-patterns: ${CORS_ALLOWED_ORIGIN_PATTERNS:*}
   security:
-    jwt-secret: ${JWT_SECRET:9e1c6f5a3b4d8f0e2c7a1b9d6f4e8a3c7d2f5b1a9e6c3d8f0b4a7c2e5d9f1a6}
+    jwt-secret: ${JWT_SECRET}
   identity-service:
     base-url: ${IDENTITY_SERVICE_BASE_URL:http://localhost:8081}
     user-validation-enabled: ${IDENTITY_USER_VALIDATION_ENABLED:true}
