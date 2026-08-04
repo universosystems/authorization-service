@@ -16,8 +16,26 @@
 	<properties>
 		<java.version>21</java.version>
 		<lombok.version>1.18.46</lombok.version>
+		<error-handling-us.version>0.1.0</error-handling-us.version>
 	</properties>
+	<repositories>
+		<repository>
+			<id>artifact-registry</id>
+			<url>artifactregistry://us-central1-maven.pkg.dev/universosystems-dev/java-libraries</url>
+			<releases>
+				<enabled>true</enabled>
+			</releases>
+			<snapshots>
+				<enabled>false</enabled>
+			</snapshots>
+		</repository>
+	</repositories>
 	<dependencies>
+		<dependency>
+			<groupId>com.universosystems</groupId>
+			<artifactId>error-handling-us</artifactId>
+			<version>${error-handling-us.version}</version>
+		</dependency>
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
 			<artifactId>spring-boot-starter-actuator</artifactId>

@@ -3,8 +3,8 @@ package com.universosystems.authorization.features.permissions.application;
 import com.universosystems.authorization.features.apps.application.AppService;
 import com.universosystems.authorization.features.permissions.domain.models.Permission;
 import com.universosystems.authorization.features.permissions.domain.repositories.PermissionRepository;
-import com.universosystems.authorization.shared.domain.exceptions.DomainException;
-import com.universosystems.authorization.shared.domain.exceptions.NotFoundException;
+import com.universosystems.errorhandling.domain.exceptions.DomainException;
+import com.universosystems.errorhandling.domain.exceptions.NotFoundException;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 

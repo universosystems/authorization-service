@@ -4,8 +4,8 @@ import com.universosystems.authorization.features.roles.application.RoleService;
 import com.universosystems.authorization.features.userroles.application.ports.IdentityUserClient;
 import com.universosystems.authorization.features.userroles.domain.models.UserRole;
 import com.universosystems.authorization.features.userroles.domain.repositories.UserRoleRepository;
-import com.universosystems.authorization.shared.domain.exceptions.DomainException;
-import com.universosystems.authorization.shared.domain.exceptions.NotFoundException;
+import com.universosystems.errorhandling.domain.exceptions.DomainException;
+import com.universosystems.errorhandling.domain.exceptions.NotFoundException;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 

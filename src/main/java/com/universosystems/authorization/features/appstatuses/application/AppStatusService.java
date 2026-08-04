@@ -2,8 +2,8 @@ package com.universosystems.authorization.features.appstatuses.application;
 
 import com.universosystems.authorization.features.appstatuses.domain.models.AppStatus;
 import com.universosystems.authorization.features.appstatuses.domain.repositories.AppStatusRepository;
-import com.universosystems.authorization.shared.domain.exceptions.DomainException;
-import com.universosystems.authorization.shared.domain.exceptions.NotFoundException;
+import com.universosystems.errorhandling.domain.exceptions.DomainException;
+import com.universosystems.errorhandling.domain.exceptions.NotFoundException;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 

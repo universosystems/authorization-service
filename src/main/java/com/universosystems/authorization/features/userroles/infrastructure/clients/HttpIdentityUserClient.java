@@ -1,8 +1,8 @@
 package com.universosystems.authorization.features.userroles.infrastructure.clients;
 
 import com.universosystems.authorization.features.userroles.application.ports.IdentityUserClient;
-import com.universosystems.authorization.shared.domain.exceptions.DomainException;
-import com.universosystems.authorization.shared.domain.exceptions.ExternalServiceException;
+import com.universosystems.errorhandling.domain.exceptions.DomainException;
+import com.universosystems.errorhandling.domain.exceptions.ExternalServiceException;
 import lombok.RequiredArgsConstructor;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.security.core.context.SecurityContextHolder;

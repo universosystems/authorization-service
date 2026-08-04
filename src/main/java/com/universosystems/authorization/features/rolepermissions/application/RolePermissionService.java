@@ -4,8 +4,8 @@ import com.universosystems.authorization.features.permissions.application.Permis
 import com.universosystems.authorization.features.rolepermissions.domain.models.RolePermission;
 import com.universosystems.authorization.features.rolepermissions.domain.repositories.RolePermissionRepository;
 import com.universosystems.authorization.features.roles.application.RoleService;
-import com.universosystems.authorization.shared.domain.exceptions.DomainException;
-import com.universosystems.authorization.shared.domain.exceptions.NotFoundException;
+import com.universosystems.errorhandling.domain.exceptions.DomainException;
+import com.universosystems.errorhandling.domain.exceptions.NotFoundException;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 
